@@ -1,0 +1,32 @@
+<html>
+<body>    
+<form id="formTransaksi" action="invoice.html" method="get">
+    <!-- isian form -->
+    <input type="text" name="nama">
+    <input type="number" name="jumlah">
+    <button type="submit">Checkout</button>
+  </form>
+
+  <!-- Letakkan script SETELAH form -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const form = document.getElementById("formTransaksi");
+
+      form.addEventListener("submit", function (e) {
+        const nama = form.nama.value.trim();
+        const jumlah = parseInt(form.jumlah.value);
+
+        if (nama.length < 3) {
+          alert("Nama minimal 3 karakter.");
+          e.preventDefault();
+        }
+
+        if (jumlah <= 0 || isNaN(jumlah)) {
+          alert("Jumlah harus lebih dari 0.");
+          e.preventDefault();
+        }
+      });
+    });
+  </script>
+  </body>
+</html>

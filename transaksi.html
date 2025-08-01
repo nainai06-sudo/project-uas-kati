@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Form Transaksi</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body style="background-color: rgb(149, 225, 95);">
+
+  <header>
+    <h1>Form Transaksi - cool moto</h1>
+  </header>
+
+  <nav>
+    <a href="index.html">Beranda</a>
+    <a href="transaksi.html">Transaksi</a>
+    <a href="invoice.html">Invoice</a>
+    <a href="kontak.html">Kontak Kami</a>
+  </nav>
+
+  <section>
+    <form id="formtransaksi" action="invoice.html" method="get">
+      <label>Nama Lengkap:</label>
+      <input type="text" name="nama" required><br>
+
+      <label>Produk:</label>
+      <select name="produk" required>
+        <option value="">--Pilih Produk--</option>
+        <option value="Oli Mesin">Oli Mesin</option>
+        <option value="Tune Up">Tune Up</option>
+        <option value="Ban Motor">Ban Motor</option>
+      </select><br>
+
+      <label>Jumlah:</label>
+      <input type="number" name="jumlah" min="1" required><br>
+
+      <label>Metode Pembayaran:</label>
+      <input type="radio" name="pembayaran" value="Cash" required>Cash
+      <input type="radio" name="pembayaran" value="Transfer" required>Transfer<br>
+
+      <label>Catatan Tambahan:</label>
+      <textarea name="catatan"></textarea><br>
+
+      <button type="submit">Checkout</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 cool moto</p>
+  </footer>
+
+</body>
+</html>
